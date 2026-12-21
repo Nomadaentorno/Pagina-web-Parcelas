@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Diego Arce | Propiedades Soy Nativo</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="diseno.css">
+  <script src="proyectos.js" defer></script>
+  <script src="planos-data.js" defer></script>
+  <script src="catalogo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><span class="icon" data-icon="leaf"></span></span><span><strong>Diego Arce</strong><small>ASESOR INMOBILIARIO</small></span></a>
+      <nav aria-label="Navegación principal"><a href="#proyectos">Proyectos</a><a href="#asesor">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+      <a class="button primary" data-contact href="https://wa.me/56962492363" target="_blank" rel="noopener"><span class="icon" data-icon="calendar"></span> Agendar visita</a>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-photo" src="imagenes/cumbres-de-yumbel-2.webp" alt="Paisaje de Cumbres de Yumbel II, con vista a la cordillera">
+      <div class="hero-shade"></div>
+      <div class="shell hero-inner">
+        <div class="eyebrow light"><span></span> PARCELAS EN EL CENTRO SUR DE CHILE</div>
+        <h1 id="hero-title">Parcelas en venta<br>en el sur de Chile.</h1>
+        <p>Explora las propiedades de Soy Nativo con la asesoría directa de Diego Arce.</p>
+        <a class="button white" href="#proyectos">Ver proyectos <span class="icon" data-icon="arrow-down"></span></a>
+      </div>
+      <button type="button" class="photo-credit" id="hero-project"><span class="icon" data-icon="pin"></span><span><small>EN LA IMAGEN</small><strong>Cumbres de Yumbel II · Biobío</strong></span><span class="icon" data-icon="arrow-right"></span></button>
+    </section>
+    <section class="catalog shell" id="proyectos" aria-labelledby="catalog-title">
+      <div class="section-heading"><div><div class="eyebrow"><span></span> ENCUENTRA TU PARCELA</div><h2 id="catalog-title">Proyectos en venta</h2></div><a class="source-mark" href="https://soynativo.cl/proyectos/" target="_blank" rel="noopener"><span>Desarrollados por</span><img src="../imagenes/logo-soy-nativo-sin-fondo.png" alt="Soy Nativo"></a></div>
+      <div class="regions" role="group" aria-label="Filtrar por región" id="regions"></div>
+      <div class="filter-bar" id="filter-bar">
+        <label class="search-field"><span class="icon" data-icon="search"></span><input id="search" type="search" placeholder="Proyecto o comuna" aria-label="Buscar proyecto o comuna"></label>
+        <button type="button" id="toggle-filters" aria-expanded="false" aria-controls="advanced-filters"><span class="icon" data-icon="sliders"></span> Filtros <span id="filters-count" hidden></span></button>
+        <div class="advanced-filters" id="advanced-filters">
+        <label class="select-field"><span>Tipo</span><select id="type"><option value="">Todos</option><option value="parcelas">Parcelas</option><option value="casa">Casa</option></select></label>
+        <label class="select-field"><span>Presupuesto</span><select id="budget"><option value="">Todos</option><option value="15000000">Hasta $15 millones</option><option value="20000000">Hasta $20 millones</option><option value="30000000">Hasta $30 millones</option><option value="45000000">Hasta $45 millones</option><option value="50000000+">Más de $50 millones</option></select></label>
+        <label class="select-field"><span>Estado</span><select id="status"><option value="">Todos</option><option>Disponible</option><option>Últimas parcelas</option><option>Próximamente</option><option>Casa en venta</option></select></label>
+        </div>
+      </div>
+      <div class="results"><div class="result-summary"><p id="result-count" aria-live="polite"></p><button type="button" id="clear-filters" hidden>Limpiar filtros</button></div><label>Ordenar por <select id="sort"><option value="low">Menor precio</option><option value="high">Mayor precio</option><option value="name">Nombre A–Z</option></select></label></div>
+      <div class="project-grid" id="project-grid"></div>
+      <div id="empty" class="empty" hidden><h3>No encontramos propiedades</h3><p>Prueba otra región o presupuesto.</p><button class="button outline" id="reset">Limpiar filtros</button></div>
+      <p class="catalog-note">Precios y estados según el <a href="https://soynativo.cl/proyectos/" target="_blank" rel="noopener">catálogo oficial de Soy Nativo</a>. Valores desde, sujetos a confirmación según lote y forma de pago.</p>
+    </section>
+    <section id="asesor" class="advisor">
+      <div class="shell advisor-inner">
+        <img class="portrait" src="../imagenes/diego-arce-asesor.webp" alt="Diego Arce, asesor comercial Soy Nativo" loading="lazy">
+        <div><div class="eyebrow light"><span></span> TU ASESOR COMERCIAL</div><h2>Hola, soy Diego Arce.</h2><p>Trabajo en la oficina central de Soy Nativo en Concepción. Te acompaño en la elección de tu parcela, las visitas y la revisión de las alternativas de pago.</p><p>Mi trabajo dentro de la empresa me permite consultar directamente los lanzamientos, oportunidades y detalles de cada proyecto.</p><div class="office"><span class="icon" data-icon="pin"></span> Cochrane 635, Concepción</div><a class="button white" data-contact href="https://wa.me/56962492363" target="_blank" rel="noopener">Conversemos <span class="icon" data-icon="arrow-right"></span></a></div>
+      </div>
+    </section>
+    <section class="contact shell" id="contacto"><div><div class="eyebrow"><span></span> CONTACTO DIRECTO</div><h2>¿Agendamos una visita?</h2><p>Consulta los lotes disponibles y las condiciones actualizadas conmigo.</p></div><a class="button primary" data-contact href="https://wa.me/56962492363" target="_blank" rel="noopener">Escríbeme por WhatsApp <span class="icon" data-icon="arrow-right"></span></a></section>
+  </main>
+  <footer><div class="shell footer-inner"><span>Diego Arce Parcelas · Asesor comercial Soy Nativo</span><a href="tel:+56962492363">+56 9 6249 2363</a></div></footer>
+  <dialog id="detail" aria-labelledby="detail-title"><div id="detail-content"></div><button class="icon-button close" id="close-detail" aria-label="Cerrar ficha" title="Cerrar ficha"><span class="icon" data-icon="x"></span></button></dialog>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <header class="viewer-bar"><strong id="viewer-title">Masterplan</strong><div class="viewer-controls"><button class="icon-button" id="zoom-out" title="Alejar" aria-label="Alejar">−</button><button class="icon-button" id="zoom-reset" title="Restablecer zoom" aria-label="Restablecer zoom">100%</button><button class="icon-button" id="zoom-in" title="Acercar" aria-label="Acercar">+</button><button class="icon-button" id="close-viewer" title="Cerrar" aria-label="Cerrar"><span class="icon" data-icon="x"></span></button></div></header>
+    <div class="plan-toolbar"><div id="plan-modes" class="plan-modes" role="group" aria-label="Etapas del proyecto"></div><a id="plan-contact" href="https://wa.me/56962492363" target="_blank" rel="noopener">Consultar con Diego <span class="icon" data-icon="arrow-right"></span></a></div>
+    <div id="plan-stage"><div id="plan-drawing"></div></div>
+    <aside id="lot-detail" hidden aria-live="polite"><button class="icon-button" id="close-lot" aria-label="Cerrar parcela"><span class="icon" data-icon="x"></span></button><div id="lot-content"></div></aside>
+    <div class="plan-status-bar"><span class="plan-legend"><span class="legend-item available">Disponible</span><span class="legend-item reserved">Reservada</span><span class="legend-item sold">Vendida</span><span class="legend-item modified">En modificación</span></span><small id="plan-date"></small></div>
+  </dialog>
+</body>
+</html>
